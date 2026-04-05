@@ -1,0 +1,6 @@
+discord.py
+aiosqlite
+yt-dlp
+pillow
+aiohttp
+pynacl
